@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Executive Function & Daily Life | Neurodivergent+ Group Session</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-teal: #5EEAD4;
+            --deep-teal: #14B8A6;
+            --soft-purple: #C084FC;
+            --warm-rose: #FDA4AF;
+            --calm-blue: #93C5FD;
+            --sage-green: #87A878;
+            --midnight: #1E293B;
+            --slate: #475569;
+            --pearl: #F8FAFC;
+            --gradient-nature: linear-gradient(135deg, #5EEAD4 0%, #93C5FD 100%);
+            --gradient-warm: linear-gradient(135deg, #FDA4AF 0%, #C084FC 100%);
+            --gradient-earth: linear-gradient(135deg, #87A878 0%, #7BA7BC 100%);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #667eea15 0%, #93C5FD15 100%);
+            min-height: 100vh;
+            color: var(--midnight);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        .bg-circle {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(60px);
+            opacity: 0.25;
+            animation: float 25s infinite ease-in-out;
+            pointer-events: none;
+        }
+
+        .bg-circle1 {
+            width: 350px;
+            height: 350px;
+            background: var(--calm-blue);
+            top: -100px;
+            right: -100px;
+        }
+
+        .bg-circle2 {
+            width: 400px;
+            height: 400px;
+            background: var(--soft-purple);
+            bottom: -150px;
+            left: -150px;
+            animation-delay: -8s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            33% { transform: translate(25px, -25px) scale(1.08); }
+            66% { transform: translate(-20px, 20px) scale(0.92); }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+            animation: slideDown 0.8s ease;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            background: var(--gradient-nature);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+            font-weight: 800;
+        }
+
+        .subtitle {
+            color: var(--slate);
+            font-size: 1.1rem;
+            font-weight: 400;
+            line-height: 1.6;
+        }
+
+        .session-context {
+            background: linear-gradient(135deg, rgba(135, 168, 120, 0.1) 0%, rgba(94, 234, 212, 0.1) 100%);
+            padding: 2rem;
+            border-radius: 20px;
+            margin-bottom: 3rem;
+            border-left: 4px solid var(--sage-green);
+        }
+
+        .session-context h2 {
+            color: var(--sage-green);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .session-context p {
+            color: var(--slate);
+            line-height: 1.7;
+            margin-bottom: 0.75rem;
+        }
+
+        .framework-reminder {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 16px;
+            margin-top: 1.5rem;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .framework-reminder h3 {
+            color: var(--deep-teal);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .principle-badge {
+            background: linear-gradient(135deg, rgba(94, 234, 212, 0.1) 0%, rgba(147, 197, 253, 0.1) 100%);
+            padding: 0.75rem;
+            border-radius: 12px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--midnight);
+            font-weight: 600;
+            border: 1px solid rgba(94, 234, 212, 0.3);
+        }
+
+        .session-structure {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+            border-top: 4px solid var(--primary-teal);
+        }
+
+        .session-structure h2 {
+            color: var(--midnight);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .icon {
+            width: 40px;
+            height: 40px;
+            background: var(--gradient-nature);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+        }
+
+        .structure-step {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: linear-gradient(135deg, rgba(94, 234, 212, 0.05) 0%, rgba(147, 197, 253, 0.05) 100%);
+            border-radius: 16px;
+            border-left: 4px solid var(--primary-teal);
+        }
+
+        .step-number {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-nature);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            color: var(--deep-teal);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .step-time {
+            display: inline-block;
+            background: rgba(94, 234, 212, 0.2);
+            padding: 0.25rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: var(--deep-teal);
+            font-weight: 600;
+            margin-left: 0.5rem;
+        }
+
+        .step-content .today-content {
+            background: white;
+            padding: 1rem;
+            border-radius: 12px;
+            margin-top: 1rem;
+            border: 2px solid rgba(94, 234, 212, 0.2);
+        }
+
+        .step-content .facilitator-note {
+            background: rgba(253, 164, 175, 0.1);
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 0.75rem;
+            font-size: 0.9rem;
+            color: var(--slate);
+            border-left: 3px solid var(--warm-rose);
+        }
+
+        .pass-banner {
+            background: linear-gradient(135deg, rgba(253, 164, 175, 0.1) 0%, rgba(192, 132, 252, 0.1) 100%);
+            padding: 1.5rem;
+            border-radius: 16px;
+            margin: 2rem 0;
+            border-left: 4px solid var(--warm-rose);
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .pass-banner-icon {
+            font-size: 2rem;
+        }
+
+        .pass-banner-text h4 {
+            color: var(--warm-rose);
+            margin-bottom: 0.5rem;
+        }
+
+        .pass-banner-text p {
+            color: var(--slate);
+            line-height: 1.7;
+        }
+
+        .content-deep-dive {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            margin-bottom: 2rem;
+            border-top: 4px solid var(--sage-green);
+        }
+
+        .expandable {
+            background: linear-gradient(135deg, rgba(253, 164, 175, 0.05) 0%, rgba(192, 132, 252, 0.05) 100%);
+            border-radius: 16px;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            border: 1px solid rgba(94, 234, 212, 0.2);
+        }
+
+        .expandable-header {
+            padding: 1.5rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: white;
+            transition: all 0.3s ease;
+        }
+
+        .expandable-header:hover {
+            background: rgba(94, 234, 212, 0.05);
+        }
+
+        .expandable-header h3 {
+            color: var(--deep-teal);
+            font-size: 1.1rem;
+        }
+
+        .expand-icon {
+            font-size: 1.5rem;
+            color: var(--primary-teal);
+            transition: transform 0.3s ease;
+        }
+
+        .expandable.open .expand-icon {
+            transform: rotate(180deg);
+        }
+
+        .expandable-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            padding: 0 1.5rem;
+        }
+
+        .expandable.open .expandable-content {
+            max-height: 5000px;
+            padding: 0 1.5rem 1.5rem;
+        }
+
+        .ef-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .ef-card {
+            background: linear-gradient(135deg, var(--pearl) 0%, white 100%);
+            padding: 1.5rem;
+            border-radius: 16px;
+            border: 2px solid rgba(94, 234, 212, 0.2);
+        }
+
+        .ef-card h4 {
+            color: var(--deep-teal);
+            margin-bottom: 0.75rem;
+            font-size: 1.1rem;
+        }
+
+        .ef-card p {
+            color: var(--slate);
+            line-height: 1.7;
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .challenge {
+            background: rgba(253, 164, 175, 0.1);
+            padding: 0.75rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: var(--slate);
+            margin-bottom: 0.75rem;
+        }
+
+        .strength {
+            background: rgba(94, 234, 212, 0.1);
+            padding: 0.75rem;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            color: var(--slate);
+        }
+
+        .prompt-box {
+            background: linear-gradient(135deg, rgba(192, 132, 252, 0.1) 0%, rgba(147, 197, 253, 0.1) 100%);
+            padding: 1.5rem;
+            border-radius: 16px;
+            margin: 1rem 0;
+            border-left: 4px solid var(--soft-purple);
+        }
+
+        .prompt-box h4 {
+            color: var(--soft-purple);
+            margin-bottom: 0.75rem;
+        }
+
+        .prompt-box p {
+            color: var(--slate);
+            line-height: 1.7;
+        }
+
+        .strategy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .strategy-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 16px;
+            border-left: 4px solid var(--calm-blue);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        }
+
+        .strategy-card h4 {
+            color: var(--deep-teal);
+            margin-bottom: 0.75rem;
+        }
+
+        .strategy-card p {
+            color: var(--slate);
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        .example {
+            background: rgba(147, 197, 253, 0.1);
+            padding: 0.75rem;
+            border-radius: 8px;
+            margin-top: 0.75rem;
+            font-size: 0.9rem;
+            color: var(--slate);
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .container { padding: 1rem; }
+            .ef-grid, .strategy-grid { grid-template-columns: 1fr; }
+        }
+
+        @media print {
+            .bg-circle { display: none; }
+            body { background: white; }
+        }
+    </style>
+</head>
+<body>
+    <div class="bg-circle bg-circle1"></div>
+    <div class="bg-circle bg-circle2"></div>
+
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>Executive Function & Daily Life</h1>
+            <p class="subtitle">
+                Session within Neurodivergent+ Group Container Framework
+            </p>
+        </div>
+
+        <!-- Session Context -->
+        <div class="session-context">
+            <h2>🌱 This Session Lives Within Our Group Container</h2>
+            <p>
+                Today's focus is <strong>Executive Function & Daily Life</strong>, but we're approaching it 
+                through our established neurodivergent-affirming framework. This means:
+            </p>
+            
+            <div class="framework-reminder">
+                <h3>Core Principles Active in Every Session:</h3>
+                <div class="principles-grid">
+                    <div class="principle-badge">🎯 Autonomy & Choice</div>
+                    <div class="principle-badge">🔮 Presuming Competence</div>
+                    <div class="principle-badge">🌈 Multiple Ways of Being</div>
+                    <div class="principle-badge">📐 Predictable Structure</div>
+                    <div class="principle-badge">🤝 Paired Over Large Group</div>
+                    <div class="principle-badge">♿ Sensory Consideration</div>
+                    <div class="principle-badge">💝 Strengths-Based Focus</div>
+                </div>
+
+                <p style="color: var(--slate); line-height: 1.7; margin-top: 1.5rem;">
+                    <strong>What this means for today:</strong> We'll explore executive function challenges not as 
+                    personal failings, but as differences in how brains work. We'll use our consistent structure 
+                    to reduce cognitive load. Pass options are always available. Your experience is the expertise.
+                </p>
+            </div>
+        </div>
+
+        <!-- The Sacred Pass -->
+        <div class="pass-banner">
+            <div class="pass-banner-icon">🛡️</div>
+            <div class="pass-banner-text">
+                <h4>Remember: "Pass" is Always Available</h4>
+                <p>
+                    At ANY point today—check-in, content, breakouts, discussion—you can say "pass" or use 
+                    a hand signal. This is honored immediately without question. Your participation is voluntary, 
+                    and your autonomy is sacred.
+                </p>
+            </div>
+        </div>
+
+        <!-- Session Structure with Today's Content -->
+        <div class="session-structure">
+            <h2>
+                <div class="icon">🏗️</div>
+                Today's Session Flow (60-75 minutes)
+            </h2>
+            <p style="color: var(--slate); margin-bottom: 2rem; line-height: 1.7;">
+                Following our predictable structure with today's EF content integrated
+            </p>
+
+            <div class="structure-step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Opening Check-In <span class="step-time">5-10 min</span></h3>
+                    <p style="color: var(--slate); line-height: 1.7; margin-bottom: 1rem;">
+                        <strong>Purpose:</strong> Transition into group space, assess current states, build connection
+                    </p>
+                    
+                    <div class="today-content">
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">Today's Check-In Prompt:</p>
+                        <p style="color: var(--slate); line-height: 1.7;">
+                            "Share your name, a one-word feeling about today, and rate your <strong>executive function 
+                            capacity</strong> right now on a scale of 1-10."
+                        </p>
+                    </div>
+
+                    <div class="facilitator-note">
+                        <strong>Facilitator:</strong> Acknowledge that showing up with EF challenges is itself an accomplishment. 
+                        Normalize that EF capacity fluctuates—there's no "should" be at a certain number. Model that it's 
+                        okay to say "pass."
+                    </div>
+                </div>
+            </div>
+
+            <div class="structure-step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Learning Goals <span class="step-time">3-5 min</span></h3>
+                    <p style="color: var(--slate); line-height: 1.7; margin-bottom: 1rem;">
+                        <strong>Purpose:</strong> Orient to session content and personal intentions
+                    </p>
+                    
+                    <div class="today-content">
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">Today's Theme:</p>
+                        <p style="color: var(--slate); line-height: 1.7; margin-bottom: 1rem;">
+                            Understanding Executive Function through a neurodivergent-affirming lens
+                        </p>
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">Participants Might:</p>
+                        <ul style="color: var(--slate); line-height: 1.7; margin-left: 1.5rem;">
+                            <li>Identify their own EF patterns and challenges</li>
+                            <li>Learn strategies that match different brain operating systems</li>
+                            <li>Connect with others' experiences and reduce isolation</li>
+                            <li>Reduce shame by reframing "deficits" as differences</li>
+                        </ul>
+                    </div>
+
+                    <div class="facilitator-note">
+                        <strong>Note:</strong> Use "might" not "will"—we honor that learning is individual and unpredictable
+                    </div>
+                </div>
+            </div>
+
+            <div class="structure-step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Content Segment 1: What is Executive Function? <span class="step-time">7 min</span></h3>
+                    <p style="color: var(--slate); line-height: 1.7; margin-bottom: 1rem;">
+                        <strong>Purpose:</strong> Psychoeducation and foundational understanding
+                    </p>
+                    
+                    <div class="today-content">
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">Key Points to Cover:</p>
+                        <ul style="color: var(--slate); line-height: 1.7; margin-left: 1.5rem;">
+                            <li><strong>Definition:</strong> EF = brain's management system for planning, organizing, focusing</li>
+                            <li><strong>Critical Reframe:</strong> These are DIFFERENCES in cognitive style, not character flaws</li>
+                            <li><strong>The 8 Key Skills:</strong> Task Initiation, Sustained Attention, Time Management, 
+                            Organization, Planning/Prioritization, Working Memory, Cognitive Flexibility, Impulse Control</li>
+                            <li><strong>Strengths-Based:</strong> EF differences often come with creativity, hyperfocus, innovative thinking</li>
+                        </ul>
+                    </div>
+
+                    <div class="facilitator-note">
+                        <strong>Visual Support:</strong> Display list of 8 EF skills. Use simple slides or whiteboard. 
+                        Keep language accessible—avoid overly clinical terminology.
+                    </div>
+                </div>
+            </div>
+
+            <div class="structure-step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h3>BREAK <span class="step-time">2 min</span></h3>
+                    <p style="color: var(--slate); line-height: 1.7;">
+                        <strong>Purpose:</strong> Reduce cognitive load, allow movement and regulation
+                    </p>
+                    
+                    <div class="facilitator-note">
+                        <strong>Model:</strong> "Let's pause for 2 minutes. Stretch, get water, fidget, move—whatever your 
+                        body needs. Breaks aren't optional—they're essential."
+                    </div>
+                </div>
+            </div>
+
+            <div class="structure-step">
+                <div class="step-number">5</div>
+                <div class="step-content">
+                    <h3>Content Segment 2: Myths & Energy Model <span class="step-time">7 min</span></h3>
+                    <p style="color: var(--slate); line-height: 1.7; margin-bottom: 1rem;">
+                        <strong>Purpose:</strong> Dismantle harmful narratives, introduce spoon theory
+                    </p>
+                    
+                    <div class="today-content">
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">Myths to Dismantle:</p>
+                        <ul style="color: var(--slate); line-height: 1.7; margin-left: 1.5rem; margin-bottom: 1rem;">
+                            <li>❌ "You're just lazy or unmotivated" → ✓ Neurobiological differences</li>
+                            <li>❌ "Just write it in a planner" → ✓ Neurotypical systems don't match your brain</li>
+                            <li>❌ "Everyone struggles with this" → ✓ When it impacts life significantly, you need different support</li>
+                            <li>❌ "You need more discipline" → ✓ Can't discipline away neurology</li>
+                        </ul>
+
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">Energy/Spoon Theory:</p>
+                        <p style="color: var(--slate); line-height: 1.7;">
+                            EF tasks consume cognitive energy. Starting tasks, switching activities, maintaining focus—
+                            all energy-intensive. Your capacity varies based on stress, sleep, environment, interest. 
+                            <strong>This isn't inconsistency—it's variable capacity.</strong>
+                        </p>
+                    </div>
+
+                    <div class="facilitator-note">
+                        <strong>Important:</strong> This section often resonates deeply and may bring up emotion. 
+                        Allow space for reactions. Normalize that recognizing these myths can be both relieving and grief-inducing.
+                    </div>
+                </div>
+            </div>
+
+            <div class="structure-step">
+                <div class="step-number">6</div>
+                <div class="step-content">
+                    <h3>BREAK <span class="step-time">2 min</span></h3>
+                    <p style="color: var(--slate); line-height: 1.7;">
+                        Another pause before strategies segment
+                    </p>
+                </div>
+            </div>
+
+            <div class="structure-step">
+                <div class="step-number">7</div>
+                <div class="step-content">
+                    <h3>Content Segment 3: Practical Strategies <span class="step-time">5-7 min</span></h3>
+                    <p style="color: var(--slate); line-height: 1.7; margin-bottom: 1rem;">
+                        <strong>Purpose:</strong> Offer options (not prescriptions) for support
+                    </p>
+                    
+                    <div class="today-content">
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">Overview 5-6 Strategy Categories:</p>
+                        <ul style="color: var(--slate); line-height: 1.7; margin-left: 1.5rem;">
+                            <li><strong>Body Doubling:</strong> Having someone present makes starting easier</li>
+                            <li><strong>External Scaffolding:</strong> Move EF out of brain into environment (timers, notes, visuals)</li>
+                            <li><strong>Reduce Cognitive Load:</strong> Automate decisions, simplify routines</li>
+                            <li><strong>Gamification:</strong> Turn boring tasks into challenges or games</li>
+                            <li><strong>Break It Down:</strong> Make steps ridiculously small</li>
+                            <li><strong>Sensory Regulation:</strong> Music, movement, fidgets help access EF</li>
+                        </ul>
+                    </div>
+
+                    <div class="facilitator-note">
+                        <strong>Language:</strong> Say "Some people find..." not "You should..." Emphasize experimentation 
+                        over prescription. What works is highly individual.
+                    </div>
+                </div>
+            </div>
+
+            <div class="structure-step">
+                <div class="step-number">8</div>
+                <div class="step-content">
+                    <h3>Paired Breakout <span class="step-time">10-15 min</span></h3>
+                    <p style="color: var(--slate); line-height: 1.7; margin-bottom: 1rem;">
+                        <strong>Purpose:</strong> Safe practice, deeper exploration, connection
+                    </p>
+                    
+                    <div class="today-content">
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">
+                            Why Pairs (Not Larger Groups):
+                        </p>
+                        <p style="color: var(--slate); line-height: 1.7; margin-bottom: 1rem;">
+                            More time to speak, less social complexity, deeper trust, safer to unmask
+                        </p>
+
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">Discussion Prompts (Share 2-3):</p>
+                        
+                        <div class="prompt-box">
+                            <h4>Prompt 1: Personal Patterns</h4>
+                            <p>
+                                Of the 8 EF skills, which 1-2 feel like your biggest daily challenges? 
+                                Take turns sharing—just listen and witness, don't problem-solve.
+                            </p>
+                        </div>
+
+                        <div class="prompt-box">
+                            <h4>Prompt 2: What You've Tried</h4>
+                            <p>
+                                Share one strategy you've tried for EF challenges. Did it work? Why or why not? 
+                                What have you learned about what your brain needs? (Failures teach us too!)
+                            </p>
+                        </div>
+
+                        <div class="prompt-box">
+                            <h4>Prompt 3: Looking Forward</h4>
+                            <p>
+                                From today, what's ONE small thing you <em>might</em> experiment with this week? 
+                                What support might you need to try it? (Emphasis on "might"—no pressure)
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="facilitator-note">
+                        <strong>Instructions:</strong> "Share about yourself, not your partner. Pass option always available. 
+                        I'll give a 2-minute warning before we return." Create breakout pairs, set timer for 12-13 minutes.
+                    </div>
+                </div>
+            </div>
+
+            <div class="structure-step">
+                <div class="step-number">9</div>
+                <div class="step-content">
+                    <h3>Large Group Discussion <span class="step-time">10-15 min</span></h3>
+                    <p style="color: var(--slate); line-height: 1.7; margin-bottom: 1rem;">
+                        <strong>Purpose:</strong> Collective wisdom-sharing, normalizing experiences
+                    </p>
+                    
+                    <div class="today-content">
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">
+                            Optional Sharing Questions:
+                        </p>
+                        <ul style="color: var(--slate); line-height: 1.7; margin-left: 1.5rem;">
+                            <li>What resonated from your paired conversation? Any shared themes or "me too" moments?</li>
+                            <li>What myths about executive function have you encountered in your life?</li>
+                            <li>How has EF impacted your self-perception? What shifts when we remove moral judgments?</li>
+                            <li>What makes EF harder or easier for you? (Stress, sleep, sensory environment, interest level)</li>
+                        </ul>
+                    </div>
+
+                    <div class="facilitator-note">
+                        <strong>Facilitation:</strong> Don't call on people—invite voluntary sharing. Validate and normalize 
+                        struggles. Highlight collective wisdom. If silence, that's okay—offer a question and wait.
+                    </div>
+                </div>
+            </div>
+
+            <div class="structure-step">
+                <div class="step-number">10</div>
+                <div class="step-content">
+                    <h3>Takeaways & Optional Activities <span class="step-time">5 min</span></h3>
+                    <p style="color: var(--slate); line-height: 1.7; margin-bottom: 1rem;">
+                        <strong>Purpose:</strong> Integration and optional practice
+                    </p>
+                    
+                    <div class="today-content">
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">
+                            Key Takeaways from Today:
+                        </p>
+                        <ul style="color: var(--slate); line-height: 1.7; margin-left: 1.5rem; margin-bottom: 1rem;">
+                            <li>EF challenges are neurological differences, not character flaws</li>
+                            <li>Traditional advice doesn't work because it's designed for different brains</li>
+                            <li>EF capacity varies—this is normal for neurodivergent brains</li>
+                            <li>Accommodations are healthcare interventions, not crutches</li>
+                            <li>Self-compassion improves outcomes; shame doesn't</li>
+                        </ul>
+
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">
+                            Optional Between-Session Invitations (NOT Homework):
+                        </p>
+                        <ul style="color: var(--slate); line-height: 1.7; margin-left: 1.5rem;">
+                            <li><strong>Option 1:</strong> Notice your EF patterns this week (curiosity, no judgment)</li>
+                            <li><strong>Option 2:</strong> Try ONE tiny strategy for a few days—learn about your brain</li>
+                            <li><strong>Option 3:</strong> Journal: "If I removed all shame around EF, what would I give myself permission to do differently?"</li>
+                            <li><strong>Option 4:</strong> Identify one EF burden to drop or do differently</li>
+                        </ul>
+                    </div>
+
+                    <div class="facilitator-note">
+                        <strong>Critical:</strong> Say "These are NOT homework" explicitly. Frame as invitations. 
+                        It's completely okay to do none of them. Permission is powerful.
+                    </div>
+                </div>
+            </div>
+
+            <div class="structure-step">
+                <div class="step-number">11</div>
+                <div class="step-content">
+                    <h3>Closing Check-Out <span class="step-time">5 min</span></h3>
+                    <p style="color: var(--slate); line-height: 1.7; margin-bottom: 1rem;">
+                        <strong>Purpose:</strong> Transition out of group space, express needs
+                    </p>
+                    
+                    <div class="today-content">
+                        <p style="color: var(--midnight); font-weight: 600; margin-bottom: 0.75rem;">Check-Out Prompt:</p>
+                        <p style="color: var(--slate); line-height: 1.7;">
+                            "One word, phrase, or feeling about where you are now as we close. What are you taking with you?"
+                        </p>
+                    </div>
+
+                    <div class="facilitator-note">
+                        <strong>Closing:</strong> Thank everyone for showing up—acknowledge that attendance with EF 
+                        challenges is courage. Note anyone who may need follow-up. Honor the experience.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Content Deep Dive Section -->
+        <div class="content-deep-dive">
+            <h2>
+                <div class="icon">📚</div>
+                Today's Content: Deep Dive Resources
+            </h2>
+            <p style="color: var(--slate); margin-bottom: 2rem; line-height: 1.7;">
+                Detailed content for facilitator preparation and participant reference
+            </p>
+
+            <div class="expandable">
+                <div class="expandable-header" onclick="toggleExpandable(this)">
+                    <h3>🧠 The 8 Executive Function Skills (Detailed)</h3>
+                    <span class="expand-icon">▼</span>
+                </div>
+                <div class="expandable-content">
+                    <div class="ef-grid">
+                        <div class="ef-card">
+                            <h4>🎯 Task Initiation</h4>
+                            <p><strong>What it is:</strong> The ability to begin tasks without excessive procrastination</p>
+                            <div class="challenge">
+                                <strong>Common challenge:</strong> "I know what I need to do, but I can't seem to start"
+                            </div>
+                            <div class="strength">
+                                <strong>Possible strength:</strong> When you do start, you might bring fresh perspective or innovative approaches
+                            </div>
+                        </div>
+
+                        <div class="ef-card">
+                            <h4>🔍 Sustained Attention</h4>
+                            <p><strong>What it is:</strong> Maintaining focus on tasks, especially boring or repetitive ones</p>
+                            <div class="challenge">
+                                <strong>Common challenge:</strong> Mind wanders, easily distracted by internal thoughts or external stimuli
+                            </div>
+                            <div class="strength">
+                                <strong>Possible strength:</strong> May have exceptional ability to hyperfocus on topics of interest
+                            </div>
+                        </div>
+
+                        <div class="ef-card">
+                            <h4>⏱️ Time Management</h4>
+                            <p><strong>What it is:</strong> Estimating time, meeting deadlines, being punctual</p>
+                            <div class="challenge">
+                                <strong>Common challenge:</strong> "Time blindness"—losing track of time, poor estimation of duration
+                            </div>
+                            <div class="strength">
+                                <strong>Possible strength:</strong> May experience deep immersion in meaningful work without clock-watching
+                            </div>
+                        </div>
+
+                        <div class="ef-card">
+                            <h4>🗂️ Organization</h4>
+                            <p><strong>What it is:</strong> Creating and maintaining systems for materials and information</p>
+                            <div class="challenge">
+                                <strong>Common challenge:</strong> Physical and mental clutter; difficulty maintaining organizational systems
+                            </div>
+                            <div class="strength">
+                                <strong>Possible strength:</strong> May develop creative, non-linear systems that work uniquely well
+                            </div>
+                        </div>
+
+                        <div class="ef-card">
+                            <h4>📋 Planning & Prioritization</h4>
+                            <p><strong>What it is:</strong> Creating roadmaps, deciding what's most important</p>
+                            <div class="challenge">
+                                <strong>Common challenge:</strong> Everything feels equally urgent; difficulty breaking down large tasks
+                            </div>
+                            <div class="strength">
+                                <strong>Possible strength:</strong> May excel at crisis management or seeing big-picture connections
+                            </div>
+                        </div>
+
+                        <div class="ef-card">
+                            <h4>🧩 Working Memory</h4>
+                            <p><strong>What it is:</strong> Holding and manipulating information in your mind</p>
+                            <div class="challenge">
+                                <strong>Common challenge:</strong> Forgetting instructions, losing train of thought mid-sentence
+                            </div>
+                            <div class="strength">
+                                <strong>Possible strength:</strong> May have exceptional long-term memory for areas of interest
+                            </div>
+                        </div>
+
+                        <div class="ef-card">
+                            <h4>🎭 Cognitive Flexibility</h4>
+                            <p><strong>What it is:</strong> Adapting to changes, shifting between tasks or perspectives</p>
+                            <div class="challenge">
+                                <strong>Common challenge:</strong> Difficulty with transitions, getting "stuck" in patterns
+                            </div>
+                            <div class="strength">
+                                <strong>Possible strength:</strong> Deep commitment and consistency when routines are established
+                            </div>
+                        </div>
+
+                        <div class="ef-card">
+                            <h4>🛡️ Impulse Control</h4>
+                            <p><strong>What it is:</strong> Thinking before acting, self-regulation</p>
+                            <div class="challenge">
+                                <strong>Common challenge:</strong> Interrupting, buying impulsively, difficulty waiting
+                            </div>
+                            <div class="strength">
+                                <strong>Possible strength:</strong> Spontaneity, quick decision-making, authentic expression
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="expandable">
+                <div class="expandable-header" onclick="toggleExpandable(this)">
+                    <h3>🛠️ Practical Strategies (Full List)</h3>
+                    <span class="expand-icon">▼</span>
+                </div>
+                <div class="expandable-content">
+                    <div class="strategy-grid">
+                        <div class="strategy-card">
+                            <h4>⚡ Reduce Cognitive Load</h4>
+                            <p>Simplify decisions, automate what you can, create routines</p>
+                            <div class="example">
+                                Example: Wear same style clothes, eat similar breakfasts, keys in ONE spot, auto-pay bills
+                            </div>
+                        </div>
+
+                        <div class="strategy-card">
+                            <h4>👥 Body Doubling</h4>
+                            <p>Having someone else present (even virtually) while you work</p>
+                            <div class="example">
+                                Example: Video call with friend, work at coffee shop, online body-doubling communities
+                            </div>
+                        </div>
+
+                        <div class="strategy-card">
+                            <h4>🎯 External Scaffolding</h4>
+                            <p>Move EF out of brain into environment with visible cues</p>
+                            <div class="example">
+                                Example: Phone by door with "LEAVE AT 8:30," visual schedule, whiteboard with today's 3 priorities
+                            </div>
+                        </div>
+
+                        <div class="strategy-card">
+                            <h4>⏰ Time Timers & Alarms</h4>
+                            <p>Visual timers help with time blindness</p>
+                            <div class="example">
+                                Example: Time Timer app, alarm 10 min before leaving, 25-min focus block timer
+                            </div>
+                        </div>
+
+                        <div class="strategy-card">
+                            <h4>🎮 Gamification</h4>
+                            <p>Turn tedious tasks into games or challenges</p>
+                            <div class="example">
+                                Example: Habitica app, race timer, song for chores, reward after boring tasks
+                            </div>
+                        </div>
+
+                        <div class="strategy-card">
+                            <h4>🗂️ "Good Enough" Organization</h4>
+                            <p>Your system doesn't have to be perfect—just work for YOU</p>
+                            <div class="example">
+                                Example: "Doom box" for random items, transparent bins, digital everything, minimal categories
+                            </div>
+                        </div>
+
+                        <div class="strategy-card">
+                            <h4>🧩 Break It Down</h4>
+                            <p>Large tasks feel impossible. Make steps RIDICULOUSLY small</p>
+                            <div class="example">
+                                Example: Not "clean kitchen" but: 1) Put dishes in sink 2) Run hot water 3) Add soap 4) Wash one dish
+                            </div>
+                        </div>
+
+                        <div class="strategy-card">
+                            <h4>🎵 Sensory Regulation</h4>
+                            <p>Sensory state impacts EF. Music, fidgets, movement help</p>
+                            <div class="example">
+                                Example: Specific playlist for focus, walk while brainstorming, fidget during meetings
+                            </div>
+                        </div>
+
+                        <div class="strategy-card">
+                            <h4>📱 Phone as External Brain</h4>
+                            <p>Offload working memory immediately</p>
+                            <div class="example">
+                                Example: Voice memos while driving, shared notes with partner, location-based reminders
+                            </div>
+                        </div>
+
+                        <div class="strategy-card">
+                            <h4>🏃 Movement Before Tasks</h4>
+                            <p>Physical movement can "unstick" executive function</p>
+                            <div class="example">
+                                Example: Jumping jacks before work, walk before difficult call, stretch between tasks
+                            </div>
+                        </div>
+
+                        <div class="strategy-card">
+                            <h4>🔄 Habit Stacking</h4>
+                            <p>Attach new behaviors to existing routines</p>
+                            <div class="example">
+                                Example: "After I brush teeth, I take meds" or "When I pour coffee, I check calendar"
+                            </div>
+                        </div>
+
+                        <div class="strategy-card">
+                            <h4>💊 Medication (When Appropriate)</h4>
+                            <p>For ADHD and some conditions, medication can significantly help EF</p>
+                            <div class="example">
+                                Example: Work with prescriber to find what helps—this is healthcare, not moral failing
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Closing Affirmation -->
+        <div class="pass-banner" style="border-left-color: var(--primary-teal);">
+            <div class="pass-banner-icon">💚</div>
+            <div class="pass-banner-text">
+                <h4>Remember: Connection Over Perfection</h4>
+                <p>
+                    The most important thing happening in this session isn't perfect content delivery—it's creating 
+                    a space where people with executive function challenges can show up authentically and feel less alone. 
+                    Your presence, not perfection, is what creates the container.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleExpandable(header) {
+            const expandable = header.parentElement;
+            expandable.classList.toggle('open');
+        }
+    </script>
+</body>
+</html>
